@@ -7,7 +7,7 @@ import { Configuration } from '../../../../../config';
 // DO NOT remove this eslint-disbable comment.
 // Copied from: https://github.com/awslabs/aws-support-tools/tree/master/Cognito/decode-verify-jwt
 
-// eslint-disable-next-line @typescript-eslint/no-var-requires
+// eslint-disable-next-line @typescript-eslint/no-require-imports
 const jwkToPem = require('jwk-to-pem');
 
 export interface ClaimVerifyRequest {
