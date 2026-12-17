@@ -1,7 +1,7 @@
-FROM node:16-alpine
+FROM node:24-alpine
 
 LABEL Maintainer="Gonzalo Plaza <gonzalo@verize.com>" \
-      Description="Lightweight container with Node 14 based on Alpine Linux"
+      Description="Lightweight container with Node 24 based on Alpine Linux"
 
 # Environment vars
 ARG NODE_ENV=development

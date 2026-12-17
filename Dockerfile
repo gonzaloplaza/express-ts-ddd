@@ -1,4 +1,4 @@
-FROM node:18-alpine AS ts-build
+FROM node:24-alpine AS ts-build
 
 RUN mkdir -p /app
 
@@ -24,10 +24,10 @@ RUN yarn build
 
 # Generate build container
 
-FROM node:18-alpine
+FROM node:24-alpine
 
 LABEL Maintainer="Gonzalo Plaza <gonzalo@verize.com>" \
-      Description="Lightweight container with Node 16 based on Alpine Linux"
+      Description="Lightweight container with Node 24 based on Alpine Linux"
 
 # Environment vars
 ARG NODE_ENV=development
@@ -46,7 +46,7 @@ RUN addgroup -S webuser \
     && adduser -S webuser -G webuser
 
 # Install Alpine dependencies
-RUN apk --no-cache add supervisor && \
+RUN apk --no-cache add supervisor openssl && \
     rm -rf /var/cache/apk/*
 
 # Configure supervisord
