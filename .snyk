@@ -1,0 +1,14 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.25.0
+ignore:
+  SNYK-JS-AXIOS-24427179:
+    - '*':
+        reason: >-
+          CVE-2026-151520 has no fixed axios version yet (1.22.0 is the latest).
+          It only affects the fetch adapter with attacker-supplied data: URLs.
+          This project only calls axios.get on the fixed Cognito jwks.json URL
+          with the default Node http adapter, so it is not exploitable here.
+          Revisit when a fixed version is released.
+        expires: 2027-02-15T00:00:00.000Z
+        created: 2026-12-17T00:00:00.000Z
+patch: {}
