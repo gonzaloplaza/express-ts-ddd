@@ -27,7 +27,7 @@
     "schema": "prisma/schema.prisma"
   },
   "dependencies": {
-    "@prisma/client": "^5.22.0",
+    "@prisma/client": "^7.10.1",
     "amazon-cognito-identity-js": "^6.3.22",
     "app-root-path": "^3.1.0",
     "awilix": "^12.1.1",
