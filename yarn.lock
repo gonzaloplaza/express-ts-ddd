@@ -2311,10 +2311,10 @@ hasown@^2.0.2, hasown@^2.0.4:
   dependencies:
     function-bind "^1.1.2"
 
-helmet@^7.2.0:
-  version "7.2.0"
-  resolved "https://registry.yarnpkg.com/helmet/-/helmet-7.2.0.tgz#8b2dcc425b4a46c88f6953481b40453cbe66b167"
-  integrity sha512-ZRiwvN089JfMXokizgqEPXsl2Guk094yExfoDXR0cBYWxtBbaSww/w+vT4WEJsBW2iTUi1GgZ6swmoug3Oy4Xw==
+helmet@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/helmet/-/helmet-9.0.0.tgz#cc1cd4d19e1af0a2be2a2216300edbe25583485d"
+  integrity sha512-qUB7OsI+3U0xCSYLJZE10TwIwG+I87WtJYUhSc/A/uEiWMYW8y425Ey8OODnZXm+P8WCr8qdtWEMHnH2D/bgfg==
 
 hmac-drbg@^1.0.1:
   version "1.0.1"

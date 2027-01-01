@@ -37,7 +37,7 @@
     "dotenv": "^16.6.1",
     "express": "^4.22.3",
     "express-validator": "^6.15.0",
-    "helmet": "^7.2.0",
+    "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
     "jwk-to-pem": "^2.0.7",
     "morgan": "^1.12.1",
